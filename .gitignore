@@ -1,0 +1,24 @@
+# Node
+node_modules
+.next
+
+# Python
+venv
+__pycache__
+*.pyc
+
+# Environment
+.env
+
+# Build
+dist
+build
+
+# Logs
+*.log
+
+# macOS/Linux
+.DS_Store
+
+# VSCode
+.vscode/settings.json
